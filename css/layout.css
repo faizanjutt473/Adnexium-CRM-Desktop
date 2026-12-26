@@ -1,0 +1,8 @@
+.shell{display:grid;grid-template-columns:220px 1fr;height:100vh}
+aside{background:linear-gradient(var(--brand) 60%,var(--deep));color:#cfe3e4;display:flex;flex-direction:column;padding:12px}
+aside img{width:100%;margin-bottom:14px}
+aside a{display:flex;gap:10px;padding:10px 12px;border-radius:10px;color:inherit;text-decoration:none;font-weight:600;margin-bottom:3px}
+aside a:hover{background:#ffffff12}aside a.on{background:var(--teal);color:#fff}
+aside .me{margin-top:auto;border-top:1px solid #ffffff22;padding-top:10px}
+main{overflow:auto;padding:24px}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.top h1{margin-right:auto}.top input,.top select{width:220px}
